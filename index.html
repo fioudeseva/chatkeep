@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatKeep — Search &amp; Export ChatGPT, Claude, Gemini Chats</title>
+<meta name="description" content="Save, search and export ChatGPT, Claude and Gemini chats to Markdown or Obsidian. 100% local — nothing leaves your browser.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<style>
+  :root{--ink:#17202b;--muted:#5b6b7c;--accent:#2563eb;--accent-dark:#1d4ed8;--bg:#f7f9fc;--card:#fff;--border:#e2e8f0}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{padding:64px 0 40px;text-align:center}
+  header img.logo{width:88px;height:88px;border-radius:20px}
+  h1{font-size:44px;line-height:1.15;margin:18px 0 10px;letter-spacing:-.02em}
+  .tagline{font-size:20px;color:var(--muted);margin:0 auto 8px;max-width:640px}
+  .sub{color:var(--muted);max-width:680px;margin:0 auto 28px}
+  .cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:14px 28px;border-radius:10px;font-size:17px}
+  .cta:hover{background:var(--accent-dark)}
+  .cta-note{display:block;margin-top:10px;color:var(--muted);font-size:14px}
+  .shots{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:40px 0}
+  .shots img{width:100%;height:auto;border:1px solid var(--border);border-radius:12px;background:#fff}
+  section{margin:48px 0}
+  h2{font-size:28px;letter-spacing:-.01em;margin:0 0 16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px}
+  .card h3{margin:0 0 8px;font-size:17px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .plan{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px}
+  .plan.pro{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+  .plan h3{margin:0 0 4px;font-size:20px}
+  .price{font-size:17px;font-weight:600;margin:0 0 14px}
+  .plan ul{margin:0;padding-left:20px;color:var(--muted)}
+  .plan li{margin:6px 0}
+  .privacy{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px}
+  .privacy p{margin:0 0 10px;color:var(--muted)}
+  .privacy p:last-child{margin-bottom:0}
+  a{color:var(--accent)}
+  footer{border-top:1px solid var(--border);margin-top:64px;padding:28px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+  footer nav{margin-bottom:14px}
+  footer nav a{margin:0 10px}
+  /* Fazier badge: keep visible, at least 120px wide */
+  #fazier-badge{min-height:40px;margin:16px auto;display:flex;justify-content:center;align-items:center}
+  #fazier-badge img,#fazier-badge svg{width:160px;min-width:120px;height:auto}
+  @media(max-width:640px){h1{font-size:34px}.shots,.plans{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="logo" src="assets/logo.png" alt="ChatKeep logo">
+    <h1>ChatKeep</h1>
+    <p class="tagline">Search &amp; export your ChatGPT, Claude, Gemini chats locally</p>
+    <p class="sub">Your best AI conversations are scattered across ChatGPT, Claude and Gemini, and finding an old one means scrolling three different apps. ChatKeep saves the chats you open into one private, searchable library in your browser.</p>
+    <a class="cta" href="https://chromewebstore.google.com/detail/chatkeep-%E2%80%94-ai-chat-search/icbcbjmgmjkbgmlnoaggjhmeajmicpnh">Add to Chrome — Free</a>
+    <span class="cta-note">Chrome extension · No account needed · 100% local</span>
+  </header>
+
+  <div class="shots">
+    <img src="assets/screenshot-search.png" alt="ChatKeep full-text search across saved AI conversations">
+    <img src="assets/screenshot-library.png" alt="ChatKeep local conversation library with folders">
+  </div>
+
+  <section>
+    <h2>What it does</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Saved automatically, locally</h3>
+        <p>Open a chat on ChatGPT, Claude or Gemini and ChatKeep saves it to a library that lives entirely in your browser. Auto-capture can be switched off; manual capture is always available.</p>
+      </div>
+      <div class="card">
+        <h3>Full-text search</h3>
+        <p>Search the full text of your saved conversations — not just titles — with snippet previews, so a good answer from weeks ago takes seconds to find again.</p>
+      </div>
+      <div class="card">
+        <h3>Folders &amp; saved prompts</h3>
+        <p>Organise and archive chats in folders, and keep reusable prompts you can copy into any AI chat.</p>
+      </div>
+      <div class="card">
+        <h3>Export anywhere</h3>
+        <p>Export any conversation to Markdown, PDF or JSON with code blocks, lists and tables preserved. Pro adds batch ZIP export and one-click Obsidian export with YAML frontmatter.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Pricing</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="price">$0</p>
+        <ul>
+          <li>Automatic local capture on ChatGPT, Claude and Gemini</li>
+          <li>Full-text search within each platform</li>
+          <li>Up to 3 folders, up to 10 saved prompts</li>
+          <li>Single-conversation export: Markdown, PDF, JSON</li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <h3>ChatKeep Pro</h3>
+        <p class="price">$6.99/month · $49/year · $79 lifetime</p>
+        <ul>
+          <li>Search across ChatGPT + Claude + Gemini at once</li>
+          <li>Unlimited nested folders and prompts</li>
+          <li>Batch export (.zip) and Obsidian export with frontmatter</li>
+          <li>Local backup &amp; restore</li>
+          <li>14-day refund</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Privacy first</h2>
+    <div class="privacy">
+      <p>ChatKeep has no server and no account. Your conversations are stored only in your browser and are never uploaded, sold, or used for ads or analytics. The only network request the extension makes is license validation if you buy Pro.</p>
+      <p>Local-first also means no cross-device sync — backup and restore is the transfer path. Read the full <a href="https://fioudeseva.github.io/chatkeep-privacy/">privacy policy</a>.</p>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <nav>
+      <a href="https://chromewebstore.google.com/detail/chatkeep-%E2%80%94-ai-chat-search/icbcbjmgmjkbgmlnoaggjhmeajmicpnh">Chrome Web Store</a>
+      <a href="https://fioudeseva.github.io/chatkeep-privacy/">Privacy Policy</a>
+    </nav>
+    <!-- FAZIER_BADGE_START: replace this placeholder with the official Fazier badge embed code after submitting on fazier.com. Keep it visible in the footer, at least 120px wide. -->
+    <div id="fazier-badge" aria-label="Fazier badge"></div>
+    <!-- FAZIER_BADGE_END -->
+    <p>ChatKeep by Zarvino Studio. Not affiliated with OpenAI, Anthropic or Google. ChatGPT, Claude and Gemini are trademarks of their respective owners.</p>
+  </div>
+</footer>
+</body>
+</html>
